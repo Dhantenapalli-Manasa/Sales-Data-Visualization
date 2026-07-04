@@ -1,0 +1,31 @@
+Product,Category,Units Sold,Price (₹)
+Laptop,Electronics,15,50000
+Mouse,Accessories,60,700
+Keyboard,Accessories,40,1200
+Printer,Electronics,12,9000
+Monitor,Electronics,20,15000
+Webcam,Electronics,18,3200
+SSD,Electronics,28,4500
+USB Drive,Accessories,70,500
+Power Bank,Accessories,35,1800
+Smart Watch,Electronics,22,8500
+Tablet,Electronics,10,28000
+Mobile Phone,Electronics,17,22000
+Charger,Accessories,45,900
+Earbuds,Electronics,38,3500
+Speaker,Accessories,25,2800
+Hard Disk,Electronics,15,5200
+Router,Electronics,19,2400
+HDMI Cable,Accessories,55,600
+Pen Drive,Accessories,48,750
+Camera,Electronics,8,45000
+Microphone,Electronics,16,4000
+Projector,Electronics,7,38000
+Desk Lamp,Accessories,32,1200
+Graphics Card,Electronics,9,42000
+Cooling Pad,Accessories,27,1500
+Bluetooth Adapter,Accessories,52,850
+UPS,Electronics,13,6500
+WiFi Extender,Electronics,21,3000
+Gaming Mouse,Accessories,31,2200
+Smart Speaker,Electronics,14,6500
